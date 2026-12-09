@@ -55,8 +55,12 @@ imageSections.forEach((section, index) => {
       return;
     }
 
-    event.preventDefault();
     const content = contentSections[index];
+    if (content.scrollHeight <= content.clientHeight) {
+      return;
+    }
+
+    event.preventDefault();
     const delta = event.deltaMode === WheelEvent.DOM_DELTA_LINE
       ? event.deltaY * 16
       : event.deltaMode === WheelEvent.DOM_DELTA_PAGE
