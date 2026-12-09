@@ -203,3 +203,25 @@ body {
     transition: none;
   }
 }
+
+.maincontent,
+.mainimages {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #555 transparent; /* Firefox */
+}
+
+.maincontent::-webkit-scrollbar,
+.mainimages::-webkit-scrollbar {
+  width: 8px;
+}
+
+.maincontent::-webkit-scrollbar-thumb,
+.mainimages::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+
+.maincontent::-webkit-scrollbar-track,
+.mainimages::-webkit-scrollbar-track {
+  background: transparent;
+}
