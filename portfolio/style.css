@@ -73,7 +73,7 @@ body {
   flex-wrap: wrap;
   align-content: flex-start;
   gap: 0.35em;
-  overflow-y: hidden;
+  overflow-y: auto;
   direction: rtl;
 }
 
@@ -88,6 +88,7 @@ body {
 .mainimage {
   flex: 0 0 auto;
   max-width: 100%;
+  max-height: 18rem;
   height: auto;
 }
 
@@ -193,7 +194,6 @@ body {
   .mainimages {
     grid-column: 1;
     grid-row: 2;
-    overflow-y: auto;
   }
 }
 
